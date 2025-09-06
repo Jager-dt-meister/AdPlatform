@@ -8,6 +8,8 @@ cd AdPlatform
 # Запуск
 dotnet run --project AdPlatformService.API
 
+http://localhost:5064/swagger/index.html
+
 # Тестирование  
 dotnet test
 
